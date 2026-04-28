@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="24/7 blocked drain plumber in Springs, Brakpan, Benoni, Boksburg, Germiston & Alberton. Fast drain unblocking. Call your Nr 1 Local Plumber now.">
+<title>Blocked Drain Plumber | Springs, Brakpan, Benoni & East Rand</title>
+
+<!-- Google Fonts for Typography -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+  /* --- CSS VARIABLES & RESET --- */
+  :root {
+    --primary-color: #0f172a; /* Deep Navy */
+    --accent-color: #dc2626;  /* Emergency Red */
+    --action-color: #16a34a;  /* Call Green */
+    --whatsapp-color: #25D366; 
+    --text-dark: #1e293b;
+    --text-light: #f8fafc;
+    --bg-light: #f1f5f9;
+    --white: #ffffff;
+    --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --radius: 12px;
+    --container-width: 1100px;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    line-height: 1.6;
+    padding-bottom: 80px; /* Space for sticky bar */
+  }
+
+  /* --- UTILITIES --- */
+  .container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  .text-center { text-align: center; }
+  .highlight { color: var(--accent-color); }
+
+  /* --- BUTTONS --- */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 28px;
+    border-radius: 50px; /* Pill shape */
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    gap: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  }
+
+  .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px rgba(0,0,0,0.15);
+  }
+
+  .btn-call {
+    background-color: var(--action-color);
+    color: white;
+    font-size: 1.1rem;
+  }
+
+  .btn-whatsapp {
+    background-color: var(--whatsapp-color);
+    color: white;
+    font-size: 1.1rem;
+  }
+
+  /* --- HEADER --- */
+  header {
+    background-color: var(--white);
+    padding: 15px 0;
+    box-shadow: var(--shadow);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  .header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .header-tagline {
+    display: none;
+    font-size: 0.9rem;
+    color: #64748b;
+  }
+
+  @media(min-width: 600px) {
+    .header-tagline { display: block; }
+  }
+
+  /* --- HERO SECTION --- */
+  .hero {
+    /* Background Image of a plumber unblocking a drain */
+    /* Changed overlay from rgba(0,0,0,0.7) to rgba(0,0,0,0.4) to make the image brighter */
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url(https://cdn.create.vista.com/api/media/small/462175556/stock-photo-main-subject-out-focus-solving-common-household-drain-problems-symptoms);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    /* Added a fallback color in case image loads slowly */
+    background-color: #0f172a;
+    
+    color: white;
+    padding: 80px 20px; /* Increased padding for better visuals */
+    text-align: center;
+    position: relative;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .hero-badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.2); /* Slightly more opaque badge for contrast */
+    backdrop-filter: blur(5px);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    border: 1px solid rgba(255,255,255,0.3);
+    color: #ef4444;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+    line-height: 1.2;
+    margin-bottom: 15px;
+    font-weight: 800;
+    /* Increased text shadow to ensure readability against the brighter image */
+    text-shadow: 0 4px 6px rgba(0,0,0,0.7); 
+  }
+
+  .hero p {
+    font-size: 1.1rem;
+    color: #cbd5e1;
+    margin-bottom: 30px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.7);
+  }
+
+  .hero-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+  }
+
+  @media(min-width: 600px) {
+    .hero h1 { font-size: 3.5rem; }
+    .hero-buttons { flex-direction: row; }
+  }
+
+  /* --- FEATURES / TRUST --- */
+  .features {
+    padding: 60px 0;
+    background: var(--white);
+  }
+
+  .section-title {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  .section-title h2 {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+  }
+
+  .grid-3 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  @media(min-width: 768px) {
+    .grid-3 { grid-template-columns: repeat(3, 1fr); }
+  }
+
+  .feature-card {
+    background: var(--bg-light);
+    padding: 30px;
+    border-radius: var(--radius);
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+
+  .feature-card:hover {
+    transform: translateY(-5px);
+    background: #e2e8f0;
+  }
+
+  .icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    display: block;
+  }
+
+  .feature-card h3 {
+    margin-bottom: 10px;
+    font-size: 1.25rem;
+  }
+
+  /* --- SERVICES --- */
+  .services {
+    padding: 60px 0;
+  }
+
+  .service-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  @media(min-width: 768px) {
+    .service-list { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  .service-item {
+    background: var(--white);
+    padding: 25px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    border-left: 5px solid var(--primary-color);
+  }
+
+  .service-icon {
+    background: var(--bg-light);
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    flex-shrink: 0;
+  }
+
+  /* --- REVIEWS --- */
+  .reviews {
+    background: var(--primary-color);
+    color: white;
+    padding: 60px 0;
+  }
+
+  .reviews h2 { color: white; }
+
+  .review-card {
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    border-radius: var(--radius);
+    backdrop-filter: blur(5px);
+  }
+
+  .stars { color: #fbbf24; margin-bottom: 10px; }
+
+  /* --- CTA BAR --- */
+  .cta-section {
+    background: #dc2626; /* Urgent Red */
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  .cta-section h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+  }
+
+  /* --- FOOTER --- */
+  footer {
+    background: #0f172a;
+    color: #94a3b8;
+    padding: 40px 20px;
+    text-align: center;
+    border-top: 1px solid #1e293b;
+    font-size: 0.9rem;
+  }
+
+  .footer-contact {
+    margin: 20px 0;
+    padding: 15px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 8px;
+    display: inline-block;
+  }
+  
+  .footer-contact a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  /* --- STICKY MOBILE BAR --- */
+  .sticky-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: var(--white);
+    display: flex;
+    box-shadow: 0 -4px 10px rgba(0,0,0,0.1);
+    z-index: 1000;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+
+  .sticky-bar a {
+    flex: 1;
+    text-align: center;
+    padding: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 1.1rem;
+    transition: background 0.2s;
+  }
+
+  .sticky-call { background-color: var(--action-color); border-right: 1px solid rgba(255,255,255,0.2); }
+  .sticky-wa { background-color: var(--whatsapp-color); }
+  
+  .sticky-call:hover { background-color: #15803d; }
+  .sticky-wa:hover { background-color: #1ebc57; }
+
+  /* Animation for pulse effect */
+  @keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.7); }
+    70% { box-shadow: 0 0 0 10px rgba(22, 163, 74, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0); }
+  }
+
+  .pulse-btn {
+    animation: pulse 2s infinite;
+  }
+
+</style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container header-content">
+      <div class="logo">
+        <span>🔧</span> Your <span class="highlight">Nr1</span> Local Plumber
+      </div>
+      <div class="header-tagline">
+        Serving Springs to Alberton
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">⚠️ 24/7 EMERGENCY SERVICE</div>
+      <h1>Blocked Drains? <br>We Fix It Fast.</h1>
+      <p>Your trusted local plumber in Springs, Brakpan, Benoni, Boksburg, Germiston & Alberton. Fast, affordable, and reliable.</p>
+      
+      <div class="hero-buttons">
+        <a href="tel:0727417844" class="btn btn-call pulse-btn">
+          <span>📞</span> Call 072 741 7844
+        </a>
+        <a href="https://wa.me/27727417844" class="btn btn-whatsapp">
+          <span>💬</span> WhatsApp Us
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features / Trust -->
+  <section class="features" id="why-us">
+    <div class="container">
+      <div class="section-title">
+        <h2>Why Choose Your Nr1 Local Plumber?</h2>
+        <p>We are the reliable local experts you can trust.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="feature-card">
+          <span class="icon">⏱️</span>
+          <h3>Fast Response</h3>
+          <p>We arrive promptly for emergency calls in the East Rand area.</p>
+        </div>
+        <div class="feature-card">
+          <span class="icon">📍</span>
+          <h3>Local Plumber</h3>
+          <p>Proudly serving Springs, Brakpan, Benoni, Boksburg, Germiston & Alberton.</p>
+        </div>
+        <div class="feature-card">
+          <span class="icon">💰</span>
+          <h3>Affordable Rates</h3>
+          <p>No hidden fees. Transparent pricing before we start.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="services">
+    <div class="container">
+      <div class="section-title">
+        <h2>Our Services</h2>
+        <p>We handle all residential and commercial blockages.</p>
+      </div>
+
+      <div class="service-list">
+        <article class="service-item">
+          <div class="service-icon">🚽</div>
+          <div>
+            <h3>Blocked Toilets</h3>
+            <p>Fast unclogging and repair. We handle overflows and stubborn blockages immediately.</p>
+          </div>
+        </article>
+
+        <article class="service-item">
+          <div class="service-icon">🍽️</div>
+          <div>
+            <h3>Kitchen Sinks</h3>
+            <p>Removal of grease, food buildup, and foreign objects causing slow drainage.</p>
+          </div>
+        </article>
+
+        <article class="service-item">
+          <div class="service-icon">🚿</div>
+          <div>
+            <h3>Shower & Baths</h3>
+            <p>Clearing hair and soap scum buildup to get your water flowing freely again.</p>
+          </div>
+        </article>
+
+        <article class="service-item">
+          <div class="service-icon">🛠️</div>
+          <div>
+            <h3>Main Drain Lines</h3>
+            <p>Professional high-pressure jetting and root removal for severe main line issues.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="reviews">
+    <div class="container">
+      <div class="section-title">
+        <h2>What Our Customers Say</h2>
+      </div>
+      <div class="grid-3">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Saved us at 11 PM! Toilet was overflowing and they were here in 40 minutes. Highly recommend."</p>
+          <br><small>— Sarah in Benoni</small>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Professional and clean. They unblocked our kitchen sink and didn't leave a mess. Fair price too."</p>
+          <br><small>— Mike in Boksburg</small>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Best plumber in the area. Answered the phone immediately and fixed the drain fast."</p>
+          <br><small>— Amanda in Springs</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Urgent CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Don't Wait - Call Now!</h2>
+      <p style="margin-bottom: 25px; opacity: 0.9;">Operators are standing by to take your call.</p>
+      <a href="tel:0727417844" class="btn btn-call" style="background: white; color: var(--action-color);">
+        📞 Call 072 741 7844
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p><strong>Your Nr1 Local Plumber</strong></p>
+      <div class="footer-contact">
+        <p>📞 <a href="tel:0727417844">072 741 7844</a></p>
+        <p>✉️ <a href="mailto:yournr1localplumber@gmail.com">yournr1localplumber@gmail.com</a></p>
+      </div>
+      <p style="margin-top: 15px;">Serving: Springs, Brakpan, Benoni, Boksburg, Germiston & Alberton</p>
+      <p style="margin-top: 20px; font-size: 0.8rem;">&copy; 2026 Drain Unblocking Service. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Sticky Bottom Bar (Mobile Optimized) -->
+  <div class="sticky-bar">
+    <a href="tel:0727417844" class="sticky-call">
+      📞 Call Now
+    </a>
+    <a href="https://wa.me/27727417844" class="sticky-wa">
+      💬 WhatsApp
+    </a>
+  </div>
+
+</body>
+</html>
